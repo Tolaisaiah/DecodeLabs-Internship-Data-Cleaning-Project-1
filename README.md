@@ -99,7 +99,7 @@ Data-Cleaning-Project/
 └── .gitignore
 How to Run the Project
 Clone the repository:
-git clone https://github.com/Tolaisaiah/DecodeLabs-Internship
+git clone https://github.com/Tolaisaiah/DecodeLabs-Internship-Data-Cleaning-Project-1
 Navigate to the project directory:
 cd Data-Cleaning-Project
 Install the required libraries:
